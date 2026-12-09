@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      var name = "Prakash";
+      console.log(name);
+
+      //   Value can change
+
+      var age = 22;
+      age = 23;
+      console.log(age);
+
+      //   Variable names can contain letters, digits, underscores, and dollar signs, but they must begin with a letter, underscore, or dollar sign. Variable names are case-sensitive.
+
+      var _myVariable = "Hello";
+      var $myVariable = "World";
+      var myVariable2 = "!";
+      console.log(_myVariable);
+      console.log($myVariable);
+      console.log(myVariable2);
+
+      //Invalid names
+      // let 2age;
+      // let user-name;
+      // let let;
+
+      // Re-declaration allowed
+
+      var city = "Chennai";
+      var city = "Bangalore";
+
+      console.log(city);
+
+      //   Hoisting
+      console.log(hoistedVariable);
+      var hoistedVariable = "I am hoisted!";
+      console.log(hoistedVariable);
+
+      console.log(hoistedFunction());
+      function hoistedFunction() {
+        return "I am a hoisted function!";
+      }
+
+      // hoisting with let Temporal Dead Zone (TDZ) - Error occurs because variable exists in memory but cannot be accessed before declaration.
+      // console.log(notHoistedVariable);
+      let notHoistedVariable = "I am not hoisted!";
+      // console.log(notHoistedVariable);
+      // console.log(notHoistedFunction());
+      const notHoistedFunction = () => {
+        return "I am not a hoisted function!";
+      };
+
+      // Variable naming conventions
+      var camelCase = "This is camelCase";
+      var snake_case = "This is snake_case";
+      var PascalCase = "This is PascalCase";
+      console.log(camelCase);
+      console.log(snake_case);
+      console.log(PascalCase);
+
+      //   Function Scope
+
+      function test1() {
+        var x = 10;
+        console.log(x);
+        console.log("Inside function");
+      }
+      test1();
+      // console.log(x);
+
+      //  Block Scope of var, let, const
+      if (true) {
+        var blockVar = "I am a block variable!";
+        let blockLet = "I am a block variable with let!";
+        const blockConst = "I am a block variable with const!";
+        console.log(blockVar);
+        console.log(blockLet);
+        console.log(blockConst);
+      }
+      // console.log(blockVar);
+      // console.log(blockLet);
+      // console.log(blockConst);
+
+      //Let
+      //   Value can change
+
+      let price = 100;
+      price = 200;
+      console.log(price);
+
+      //cannot re-declare with let
+      let city1 = "Chennai";
+      // let city1 = "Madurai";
+
+      //   Constants
+      const PI = 3.14;
+      console.log(PI);
+      // PI = 3.14;
+
+      //   Must initialize immediately
+      // const age1;
+      // age1 = 22;
+
+      // Objects can still change internally
+      const user = {
+        name: "Harish",
+      };
+
+      user.name = "Kumar";
+
+      console.log(user);
+
+      //   Array can change internally
+      const numbers = [1, 2, 3];
+      numbers.push(4);
+      console.log(numbers);
+
+      //   Data Types Stored in Variables
+      let name2 = "harish";
+      let age2 = 22;
+      let isStudent = true;
+      let marks = null;
+      let city2;
+
+      console.log(typeof name2);
+      console.log(typeof age2);
+      console.log(typeof isStudent);
+      console.log(typeof marks);
+      console.log(typeof city2);
+
+      //   Dynamic Typing
+      let value = 10;
+      value = "hello";
+      value = true;
+      console.log(value);
+
+      // Case Sensitive
+      let name4 = "Prakash";
+      let Name4 = "Kumar";
+
+      console.log(name4);
+      console.log(Name4);
+
+      //  Variable Scope
+      let globalVar = "I am a global variable!";
+      function outerFunction() {
+        let outerVar = "I am an outer variable!";
+        console.log(globalVar);
+        console.log(outerVar);
+        function innerFunction() {
+          let innerVar = "I am an inner variable!";
+          console.log(globalVar);
+          console.log(outerVar);
+          console.log(innerVar);
+        }
+        innerFunction();
+        // console.log(innerVar);
+      }
+      outerFunction();
+
+      // Primitive vs Reference Types
+      let a = 10;
+      let b = a;
+      b = 20;
+      console.log(a);
+      console.log(b);
+
+      const user1 = {
+        name: "Prakash",
+      };
+      const user2 = user1;
+      user2.name = "Kumar";
+      console.log(user1.name);
+      console.log(user2.name);  
+
+      //  Variable Shadowing - Inner variable hide outer variable with same name
+
+      let name5 = "Prakash";
+      function test() {
+        let name5 = "Kumar";
+        console.log(name5);
+      }
+      test();
+      console.log(name5);
+    </script>
+  </body>
+</html>

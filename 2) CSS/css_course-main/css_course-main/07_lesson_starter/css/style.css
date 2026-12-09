@@ -1,0 +1,21 @@
+body {
+  font-size: 2rem;
+}
+a {
+  text-decoration: none;
+  /* cursor: not-allowed; */
+  cursor: pointer;
+  color: brown;
+}
+a:visited {
+  color: rgb(8, 96, 238);
+}
+a:hover,
+a:focus {
+  color: rgb(18, 218, 38);
+  opacity: 0.5;
+  background-color: aqua;
+}
+a:active {
+  color: rgba(245, 5, 41, 0.972);
+}

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Box to Parent Containers</title>
+    <style>
+      .container1 {
+        height: 200px;
+        background-color: #87cefa;
+        padding: 10px;
+        position: relative;
+      }
+
+      .box1 {
+        position: absolute;
+        width: 100px;
+        height: 100px;
+        background-color: blue;
+        color: white;
+        text-align: center;
+        line-height: 100px;
+        top: 10px;
+        left: 10px;
+      }
+
+      .container2 {
+        margin-top: 200px;
+        height: 200px;
+        background-color: #90ee90;
+        padding: 10px;
+      }
+
+      .box2 {
+        position: absolute;
+        width: 100px;
+        height: 100px;
+        background-color: green;
+        color: white;
+        text-align: center;
+        line-height: 100px;
+        top: 10px;
+        left: 120px;
+      }
+
+      .container3 {
+        margin-top: 200px;
+        height: 200px;
+        background-color: #ffcccb;
+        padding: 10px;
+        position: relative;
+      }
+
+      .box3 {
+        position: absolute;
+        width: 100px;
+        height: 100px;
+        background-color: red;
+        color: white;
+        text-align: center;
+        line-height: 100px;
+        top: -200px;
+        left: 230px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container1">
+      <div class="box1">Box 1</div>
+
+      <div class="container2">
+        <div class="box2">Box 2</div>
+
+        <!-- <div class="container3">
+          <div class="box3">Box 3</div>
+        </div> -->
+      </div>
+    </div>
+  </body>
+</html>

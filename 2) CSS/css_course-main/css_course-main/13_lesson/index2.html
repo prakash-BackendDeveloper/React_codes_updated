@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .rating-container {
+        position: relative;
+      }
+      .rating-popup {
+        display: none;
+        position: absolute;
+        top: 25px;
+        left: 0;
+        background: #fff;
+        border: 1px solid #ddd;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+        padding: 16px;
+        width: 260px;
+        z-index: 10;
+        border-radius: 8px;
+      }
+
+      .rating-container:hover .rating-popup {
+        display: block;
+      }
+
+      .rating-summary {
+        cursor: pointer;
+        color: #e47911;
+        font-weight: bold;
+      }
+
+      .bar-row {
+        margin-bottom: 14px;
+        font-size: 13px;
+      }
+
+      .bar {
+        background: #ffa41c;
+        height: 8px;
+        margin: 0 6px;
+        border-radius: 4px;
+        display: inline-block;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="rating-container">
+      <span class="rating-summary"> ★★★★☆ 4.3 out of 5 </span>
+      <div class="rating-popup">
+        <strong>4.3 out of 5</strong><br />
+        6,502 global ratings
+        <div class="bar-row">
+          5 star
+          <div class="bar" style="width: 68%"></div>
+          68%
+        </div>
+        <div class="bar-row">
+          4 star
+          <div class="bar" style="width: 17%"></div>
+          17%
+        </div>
+        <div class="bar-row">
+          3 star
+          <div class="bar" style="width: 5%"></div>
+          5%
+        </div>
+        <div class="bar-row">
+          2 star
+          <div class="bar" style="width: 2%"></div>
+          2%
+        </div>
+        <div class="bar-row">
+          1 star
+          <div class="bar" style="width: 8%"></div>
+          8%
+        </div>
+        <a href="#">See customer reviews</a>
+      </div>
+    </div>
+  </body>
+</html>

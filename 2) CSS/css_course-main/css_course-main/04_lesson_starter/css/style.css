@@ -1,0 +1,4 @@
+/* html, body, header, h1, main, p, Applying css in each element */
+* {
+  border: 5px solid black;
+}

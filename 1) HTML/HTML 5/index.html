@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      /* nav a {
+        margin-right: 10px;
+      }
+      .row {
+        display: flex;
+      }
+      .head {
+        position: relative;
+      }
+      .container {
+        position: relative;
+        z-index: 1;
+      }
+      .container1 {
+        background-color: red;
+        position: fixed;
+        top: 0;
+      } */
+    </style>
+  </head>
+
+  <body>
+    <!-- <div style="background-color: blue">
+      <div>hello world</div>
+      <div>
+        <p>box1</p>
+        <p>box1</p>
+        <p>box1</p>
+      </div>
+    </div> -->
+
+    <!-- <form>
+      Email : <input type="email" /><br />
+      Birthday: <input type="date" min="1900-01-01" max="2024-12-31" /><br />
+      Age: <input type="number" min="1" max="100" /><br />
+      Volume: <input type="range" min="0" max="100" /><br />
+      Favorite Color: <input type="color" /><br />
+    </form>
+    <br />
+    <hr /> -->
+
+    <!-- Handling Audio and Video in HTML5 -->
+    <!-- <h2>Handling Audio and Video in HTML5</h2>
+    <audio controls>
+      <source src="./Diya-Diya-MassTamilan.dev.mp3" type="audio/mpeg" />
+      Your browser does not support audio.
+    </audio>
+
+    <video width="320" height="240" controls>
+      <source src="./VID20230417192736.mp4" type="video/mp4" />
+      Your browser does not support video.
+    </video> -->
+
+    <!-- <header>
+      <nav>
+        <h1>My Website</h1>
+      </nav>
+    </header> -->
+
+    <!-- Semantic Tags -->
+
+    <!-- <header>
+      <h1>My Website</h1>
+      <p>Welcome to my simple semantic page!</p>
+    </header>
+
+    <div style="margin-top: 200px">hi</div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </nav>
+
+    <main>
+      <section>
+        <h2>Latest Articles</h2>
+
+        <article>
+          <h3>Article 1</h3>
+          <p>This is the first article content.</p>
+        </article>
+
+        <article>
+          <h3>Article 2</h3>
+          <p>This is the second article content.</p>
+        </article>
+      </section>
+
+      <aside>
+        <h3>Related Links</h3>
+        <ul>
+          <li><a href="#">Related Topic 1</a></li>
+          <li><a href="#">Related Topic 2</a></li>
+        </ul>
+      </aside>
+      <footer>
+        <p>Footer Information</p>
+      </footer>
+    </main>
+    -->
+
+    <!-- iframe starts here -->
+    <!-- <iframe
+      src="https://www.youtube.com/embed/JHJmFbLeK-Y"
+      width="1500"
+      height="1000"
+      title="Amazon page"
+    >
+    </iframe> -->
+    <!-- iframe ends here -->
+
+    <!-- <p>Below is the embedded site inside iframe.</p>
+
+    <footer>
+      <p>&copy; 2025 My Website. All rights reserved.</p>
+    </footer> -->
+
+    <br />
+    <hr />
+
+    <!-- Handling Events -->
+    <button onclick="alert('You clicked me!')">Click Me</button>
+
+    <h2>LocalStorage and SessionStorage Example</h2>
+
+    <script>
+      //  Store and retrieve from localStorage
+      localStorage.setItem("username", "Mega sri");
+      // alert("LocalStorage: " + localStorage.getItem("username"));
+      console.log(localStorage.getItem("username"));
+
+      //   Store and retrieve from sessionStorage
+      sessionStorage.setItem("user", "Gayathri");
+      // alert("SessionStorage: " + sessionStorage.getItem("user"));
+      console.log(sessionStorage.getItem("user"));
+    </script>
+
+    <!-- <h2>Web Worker Example</h2>
+    <button onclick="startWorker()">Start Worker</button>
+    <p id="result">Result will appear here</p> -->
+
+    <!-- <script>
+      let worker;
+
+      function startWorker() {
+        if (typeof Worker !== "undefined") {
+          if (!worker) {
+            worker = new Worker("worker.js"); // Create a new worker
+          }
+
+          // Send message to worker
+          worker.postMessage("Start");
+
+          // Receive message from worker
+          worker.onmessage = function (event) {
+            document.getElementById("result").innerText =
+              "Message from worker: " + event.data;
+          };
+        } else {
+          alert("Web Workers are not supported in this browser.");
+        }
+      }
+    </script>
+
+    <div class="row">
+      <div>
+        <img src="../HTML/images/maxresdefault.jpg" alt="" width="250" />
+      </div>
+      <div>
+        <img src="../HTML/images/maxresdefault.jpg" alt="" width="250" />
+      </div>
+      <div>
+        <img src="../HTML/images/maxresdefault.jpg" alt="" width="250" />
+      </div>
+    </div> -->
+
+    <!-- worker.terminate(); -->
+  </body>
+</html>

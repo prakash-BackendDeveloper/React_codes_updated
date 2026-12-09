@@ -1,0 +1,64 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Flex Grow vs Shrink vs Basis</title>
+
+    <style>
+      .parent {
+        display: flex;
+        width: 400px;
+        border: 3px solid black;
+        margin-bottom: 15px;
+      }
+
+      .card {
+        padding: 15px;
+        border: 2px solid blue;
+        background-color: lightblue;
+      }
+
+      .grow .card {
+        flex-grow: 1;
+      }
+
+      .shrink .card {
+        width: 200px;
+        flex-shrink: 1;
+        box-sizing: border-box;
+      }
+
+      .basis .card {
+        flex-grow: 1;
+        flex-basis: 0%;
+        box-sizing: border-box;
+      }
+
+      h3 {
+        font-family: Arial;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h3>1. Flex Grow</h3>
+    <div class="parent grow">
+      <div class="card">Card 1</div>
+      <div class="card">Card 2</div>
+      <div class="card">Card 3</div>
+    </div>
+
+    <h3>2. Flex Shrink</h3>
+    <div class="parent shrink">
+      <div class="card">Card 1</div>
+      <div class="card">Card 2</div>
+      <div class="card">Card 3</div>
+    </div>
+
+    <h3>3. Flex Basis</h3>
+    <div class="parent basis">
+      <div class="card">Short</div>
+      <div class="card">This card has longer text</div>
+      <div class="card">Medium text</div>
+    </div>
+  </body>
+</html>

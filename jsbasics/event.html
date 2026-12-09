@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!doctype html>
+    <html>
+      <body>
+        <!-- Event bubble parent and child -->
+        <!-- <div id="parent" style="padding: 50px; background: #f0f0f0">
+          Parent Element
+          <button id="child">Click Me (Child)</button>
+        </div>
+
+
+        <script>
+          const child = document.getElementById("child");
+          const parent = document.getElementById("parent");
+
+          // Child listener
+          child.addEventListener("click", function (event) {
+            console.log("Child handler ran first");
+          });
+
+          // Parent listener
+          parent.addEventListener("click", function (event) {
+            console.log("Parent handler ran second");
+          });
+        </script> -->
+
+        <!-- Event bubble, grandparent, parent and child -->
+
+        <!-- <div id="grandparent" style="padding: 30px; background: #ffe0e0">
+          Grandparent
+          <div id="parent" style="padding: 30px; background: #e0ffe0">
+            Parent
+            <br />
+            <button id="child">Child Button</button>
+          </div>
+        </div>
+
+        <script>
+          document.getElementById("child").addEventListener("click", () => {
+            console.log("Child clicked");
+          });
+          document.getElementById("parent").addEventListener("click", () => {
+            console.log("Parent clicked");
+          });
+          document
+            .getElementById("grandparent")
+            .addEventListener("click", () => {
+              console.log("Grandparent clicked");
+            });
+        </script> -->
+
+        <!-- Event capturing parent and child -->
+
+        <div id="grandparent" style="padding: 30px; background: #ffe0e0">
+          Grandparent
+          <div id="parent" style="padding: 30px; background: #e0ffe0">
+            Parent
+            <br />
+            <button id="child">Child Button</button>
+          </div>
+        </div>
+
+        <script>
+          document.getElementById("grandparent").addEventListener(
+            "click",
+            () => {
+              console.log("Grandparent clicked (capturing)");
+            },
+            true,
+          );
+
+          document.getElementById("parent").addEventListener(
+            "click",
+            () => {
+              console.log("Parent clicked (capturing)");
+              // Stop event from bubbling to grandparent
+            },
+            true,
+          );
+
+          document.getElementById("child").addEventListener(
+            "click",
+            () => {
+              console.log("Child clicked (target)");
+            },
+            true,
+          );
+        </script>
+      </body>
+    </html>
+  </body>
+</html>

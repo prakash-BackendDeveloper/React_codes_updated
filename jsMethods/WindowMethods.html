@@ -1,0 +1,125 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Window Object Methods Demo</title>
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 40px;
+      }
+
+      button {
+        display: block;
+        margin: 10px 0;
+        padding: 10px 16px;
+        cursor: pointer;
+      }
+
+      .spacer {
+        height: 1200px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h2>JavaScript Window Object Methods</h2>
+
+    <button onclick="showAlert()">Alert</button>
+
+    <button onclick="showPrompt()">Prompt</button>
+
+    <button onclick="showConfirm()">Confirm</button>
+
+    <button onclick="openWindow()">Open Google</button>
+
+    <button onclick="printPage()">Print Page</button>
+
+    <button onclick="scrollDown()">Scroll Down</button>
+
+    <button onclick="showSize()">Show Window Size</button>
+
+    <button onclick="goBack()">History Back</button>
+
+    <button onclick="reloadPage()">Reload Page</button>
+
+    <button onclick="showLocation()">Show Current URL</button>
+
+    <button onclick="startTimeout()">setTimeout Example</button>
+
+    <button onclick="startInterval()">setInterval Example</button>
+
+    <button onclick="stopInterval()">Stop Interval</button>
+
+    <div class="spacer"></div>
+
+    <script>
+      let intervalId;
+
+      function showAlert() {
+        window.alert("Hello Prakash!");
+      }
+
+      function showPrompt() {
+        let name = window.prompt("Enter your name");
+
+        console.log("User Name:", name);
+      }
+
+      function showConfirm() {
+        let result = window.confirm("Are you sure?");
+
+        console.log(result);
+      }
+
+      function openWindow() {
+        window.open("https://google.com", "_blank");
+      }
+
+      function printPage() {
+        window.print();
+      }
+
+      function scrollDown() {
+        window.scrollTo(0, 500);
+      }
+
+      function showSize() {
+        alert(
+          "Width: " + window.innerWidth + "\nHeight: " + window.innerHeight,
+        );
+      }
+
+      function goBack() {
+        history.back();
+      }
+
+      function reloadPage() {
+        location.reload();
+      }
+
+      function showLocation() {
+        alert(window.location.href);
+        window.location.href = "https://google.com";
+      }
+
+      function startTimeout() {
+        setTimeout(() => {
+          alert("Executed after 2 seconds");
+        }, 2000);
+      }
+
+      function startInterval() {
+        intervalId = setInterval(() => {
+          console.log("Running every 1 second");
+        }, 1000);
+      }
+
+      function stopInterval() {
+        clearInterval(intervalId);
+
+        console.log("Interval Stopped");
+      }
+    </script>
+  </body>
+</html>

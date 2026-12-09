@@ -1,0 +1,51 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+p {
+  background-color: aqua;
+  margin-top: 10px;
+  width: 50%;
+}
+/* padding, height, width, margin top and bottom doesn't work in inline element */
+.opposite {
+  display: inline-block;
+  color: red;
+  background-color: aliceblue;
+  margin-top: 50px;
+  margin-bottom: 50px;
+  margin-left: 20px;
+  margin-right: 20px;
+  padding: 20px;
+  height: 200px;
+}
+nav {
+  text-align: right;
+  background-color: rgb(195, 15, 15);
+}
+/* Margin-Inline - margin-left and margin-right */
+li {
+  display: inline-block;
+  padding: 20px;
+  margin-inline: 10px;
+}
+li a {
+  text-decoration: none;
+  color: rgb(222, 235, 246);
+  font-size: 30px;
+  /* display: none; */
+}
+.divClass {
+  width: 200px;
+  height: 100px;
+  /* white-space: nowrap; */
+  /* overflow-x: scroll; */
+  /* normal means wrap(next line) */
+  white-space: normal;
+  /* overflow: hidden; */
+  /* both horizontal and vertically */
+  /* overflow: auto; */
+
+  /* overflow-y: scroll; */
+}

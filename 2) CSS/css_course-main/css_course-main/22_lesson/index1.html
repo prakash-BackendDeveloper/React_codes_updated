@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Transition Timing Function Demo</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: #f9f9f9;
+        padding: 30px;
+      }
+
+      h2 {
+        text-align: center;
+        color: #333;
+        margin-bottom: 40px;
+      }
+
+      .container {
+        width: 90%;
+        max-width: 600px;
+        margin: auto;
+      }
+
+      .row {
+        margin-bottom: 30px;
+      }
+
+      .label {
+        margin-bottom: 8px;
+        font-weight: bold;
+        color: #555;
+      }
+
+      .track {
+        position: relative;
+        height: 40px;
+        background: #ddd;
+        border-radius: 20px;
+        overflow: hidden;
+      }
+
+      .ball {
+        width: 30px;
+        height: 30px;
+        border-radius: 50%;
+        background: steelblue;
+        position: absolute;
+        top: 5px;
+        left: 5px;
+        transition: left 2s;
+      }
+      .linear .ball {
+        transition-timing-function: linear;
+        background-color: #1abc9c;
+      }
+      .ease .ball {
+        transition-timing-function: ease;
+        background-color: #3498db;
+      }
+      .ease-in .ball {
+        transition-timing-function: ease-in;
+        background-color: #9b59b6;
+      }
+      .ease-out .ball {
+        transition-timing-function: ease-out;
+        background-color: #e67e22;
+      }
+      .ease-in-out .ball {
+        transition-timing-function: ease-in-out;
+        background-color: #e74c3c;
+      }
+      .track:hover .ball {
+        left: 520px;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Transition Timing Function – Visual Differences</h2>
+
+    <div class="container">
+      <div class="row linear">
+        <div class="label">linear – same speed from start to end</div>
+        <div class="track"><div class="ball"></div></div>
+      </div>
+
+      <div class="row ease">
+        <div class="label">ease – slow start & end, fast middle (default)</div>
+        <div class="track"><div class="ball"></div></div>
+      </div>
+
+      <div class="row ease-in">
+        <div class="label">ease-in – slow start, fast end</div>
+        <div class="track"><div class="ball"></div></div>
+      </div>
+
+      <div class="row ease-out">
+        <div class="label">ease-out – fast start, slow end</div>
+        <div class="track"><div class="ball"></div></div>
+      </div>
+
+      <div class="row ease-in-out">
+        <div class="label">ease-in-out – slow start & end, fast middle</div>
+        <div class="track"><div class="ball"></div></div>
+      </div>
+    </div>
+  </body>
+</html>

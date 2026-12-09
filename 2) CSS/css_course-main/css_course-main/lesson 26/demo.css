@@ -1,0 +1,153 @@
+/* cursor : pointer */
+.btn {
+  cursor: pointer;
+}
+
+/* common flex */
+.container {
+  display: flex;
+  border: 1px solid black;
+  margin: 10px 0;
+}
+
+/* flex-direction : row */
+/* flex-direction works only when we add display : flex */
+.row {
+  flex-direction: row;
+}
+
+/* flex-direction : column */
+.column {
+  flex-direction: column;
+}
+
+/* gap */
+/*  gap works only when we add display : flex or grid */
+.gap-box {
+  gap: 2rem;
+}
+
+/* z-index */
+.box {
+  width: 100px;
+  height: 100px;
+}
+.red {
+  background: rgba(255, 0, 0, 0.871);
+  z-index: 1001;
+  position: sticky;
+  top: 0;
+  left: 400px;
+}
+
+/* opacity */
+.hide-box {
+  opacity: 0.2;
+}
+
+/* margin : auto */
+.center-box {
+  width: 200px;
+  height: 100px;
+  margin: 0 auto;
+  background: lightblue;
+}
+
+/* margin-left */
+.left-space {
+  margin-left: 2rem;
+}
+
+/* list-style */
+.no-bullets {
+  list-style: none;
+}
+
+/* scroll-behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+/* max-width */
+.img {
+  max-width: 50%;
+}
+
+/* aspect-ratio */
+.card {
+  width: 200px;
+  aspect-ratio: 4/5;
+  background: lightcoral;
+}
+
+/* object-fit */
+.cover-img {
+  width: 200px;
+  height: 200px;
+  object-fit: fill;
+}
+/* cover → fill + crop
+contain → fit + space
+fill → stretch (no ratio) */
+
+/* flex: 1 */
+.flex-box {
+  display: flex;
+}
+.grow {
+  flex: 1;
+  background: lightblue;
+}
+
+/* align-self */
+.flex-container {
+  display: flex;
+  align-items: center;
+  height: 150px;
+}
+.top {
+  align-self: flex-start;
+}
+
+/* overflow */
+.overflow-box {
+  width: 150px;
+  height: 30px;
+  border: 1px solid black;
+  white-space: nowrap; /* prevent text from wrapping to the next line / normal - auto next line */
+  overflow: auto; /* change to hidden/scroll/visible */
+}
+
+/* transition */
+.hover-box {
+  width: 100px;
+  height: 100px;
+  background: red;
+  transition: all 0.3s ease;
+}
+.hover-box:hover {
+  background: blue;
+  transform: scale(1.2);
+}
+
+/* hamburger */
+.hamburger span {
+  display: block;
+  width: 30px;
+  height: 4px;
+  background: black;
+  margin: 5px;
+  transition: 0.3s;
+}
+
+.hamburger.active span:nth-child(1) {
+  transform: rotate(45deg) translate(10px, 10px);
+}
+
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(7px, -7px);
+}

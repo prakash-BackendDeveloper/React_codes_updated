@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Local Storage Example</h1>
+    <input type="text" id="input" placeholder="Enter something">
+    <button id="save">Save to Local Storage</button>
+    <button id="load">Load from Local Storage</button>
+
+   <button id="saveSession">Save to Session Storage</button>
+   <button id="loadSession">Load from Session Storage</button>
+    <p id="output"></p>
+
+    <script>
+        document.getElementById('save').addEventListener('click', function() {
+            var userInput = document.getElementById('input').value;
+            localStorage.setItem('LocalData', userInput);
+            document.getElementById('input').value = '';
+        });
+
+        document.getElementById('load').addEventListener('click', function() {
+            var storedData = localStorage.getItem('LocalData');
+            document.getElementById('output').innerText = storedData ? storedData : 'No data found';
+        });
+
+        document.getElementById('saveSession').addEventListener('click', function() {
+            var userInput = document.getElementById('input').value;
+            sessionStorage.setItem('SessionData', userInput);
+            document.getElementById('input').value = '';
+        });
+
+        document.getElementById('loadSession').addEventListener('click', function() {
+            var storedData = sessionStorage.getItem('SessionData');
+            document.getElementById('output').innerText = storedData ? storedData : 'No data found';
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div id="herosection">Click Me</div>
+    <script>
+      //  Function Declaration - Hoisted
+      //   reusable functions
+      // general program logic
+      console.log(greet("Vino"));
+      function greet(name) {
+        return `Hello, ${name}!`;
+      }
+      // console.log(greet("Vino"));
+
+      // Function Expression - Function is stored inside variable - Not fully hoisted.
+      // assigning functions dynamically
+      // console.log(add(5, 3));
+      const add = function (a, b) {
+        return a + b;
+      };
+      console.log(add(5, 3));
+
+      // Arrow Function - Short syntax introduced in ES6 - Arrow functions do NOT create their own 'this'.
+      const multiply = (a, b) => a * b;
+      const add1 = (a, b) => a + b;
+
+      console.log(multiply(4, 5));
+      console.log(add1(4, 5));
+
+      const obj = {
+        name: "Prakash",
+
+        normal: function () {
+          console.log(this.name);
+        },
+
+        arrow: () => {
+          console.log(this); // In arrow functions, 'this' refers to the surrounding context (global object in this case)
+          console.log(this.name);
+        },
+      };
+
+      obj.normal();
+      obj.arrow();
+
+      // Anonymous Function - function without name, often used as callback functions.
+      document
+        .getElementById("herosection")
+        .addEventListener("click", function () {
+          console.log("Button Clicked!");
+        });
+
+      setTimeout(function () {
+        console.log("Hi");
+      }, 1000);
+    </script>
+  </body>
+</html>

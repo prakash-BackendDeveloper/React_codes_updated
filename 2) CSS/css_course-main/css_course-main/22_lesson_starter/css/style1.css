@@ -1,0 +1,71 @@
+.box::before {
+  content: "★ ";
+  color: rgb(243, 93, 7);
+}
+.box::after {
+  content: " ✓";
+  color: green;
+}
+.text::first-letter {
+  font-size: 30px;
+  color: red;
+}
+
+.text::first-line {
+  color: blue;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+li::marker {
+  content: "👉 ";
+  font-size: 20px;
+}
+
+input[type="text"] {
+  border: 2px solid blue;
+  padding: 10px;
+}
+
+input[type="email"] {
+  border: 2px solid green;
+  padding: 10px;
+}
+
+input[type="password"] {
+  border: 2px solid red;
+  padding: 10px;
+}
+
+input[type="number"] {
+  border: 2px solid orange;
+  padding: 10px;
+}
+
+input:focus {
+  outline: none;
+  background-color: #c9f6b8;
+}
+
+input::placeholder {
+  color: rgb(146, 15, 124);
+  font-style: italic;
+}
+
+.card {
+  /* float: left; */
+  margin: 0 auto;
+  width: 200px;
+  height: 100px;
+  background: white;
+  box-shadow: 5px 5px 8px gray;
+  padding: 10px;
+}
+
+#myid {
+  background-color: blue;
+}
+
+.myclass {
+  background-color: gray !important;
+}

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!--  Debounce Meaning Wait for some time before executing the function. If the
+    event happens again before the time finishes, the timer resets. Simple Idea
+    Execute only after the user stops doing something. -->
+    <!--1)  h he hel hell hello - Without debounce: 5 API calls happen, With debounce:
+    only 1 API call after typing stops -->
+    <!-- 2)  Auto Save in Forms like google docs - Save only after user stops typing for a while, instead of saving -->
+
+    <input type="text" id="input" />
+
+    <script>
+      function debounce(fn, delay) {
+        let timer;
+
+        return function () {
+          clearTimeout(timer);
+
+          timer = setTimeout(() => {
+            fn();
+          }, delay);
+        };
+      }
+      function search() {
+        console.log("Searching...");
+      }
+
+      const debouncedSearch = debounce(search, 3000);
+
+      input.addEventListener("keyup", debouncedSearch);
+    </script>
+  </body>
+</html>

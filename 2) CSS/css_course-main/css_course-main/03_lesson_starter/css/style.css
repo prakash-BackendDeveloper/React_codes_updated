@@ -1,0 +1,35 @@
+/* Changing whole element */
+/* html or body */
+body {
+  font-size: 30px;
+  font-family: "Courier New", Courier, monospace;
+  line-height: 2em;
+  margin: 10px 20px;
+  border: 10px dashed black;
+  padding: 20px;
+  background-color: gainsboro;
+}
+/* Top to bottom */
+p {
+  color: black;
+}
+p {
+  color: rgba(18, 18, 168, 0.466);
+}
+p {
+  color: rgb(184, 17, 17, 0.9);
+}
+/* we should manually inherit these elements */
+/* How to find particular CSS */
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+/* semantic elements */
+section {
+  text-align: center;
+}
+
+/* https://coolors.co/contrast-checker/112a46-acc8e5 */

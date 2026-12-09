@@ -1,0 +1,126 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.navbar {
+  background-color: rgb(4, 4, 51);
+  overflow: hidden;
+  padding: 5px;
+}
+.navbar a {
+  color: white;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 20px;
+  display: flex;
+  font-weight: bold;
+  font-family: "Times New Roman", Times, serif;
+}
+.navbar a:hover {
+  background-color: rgb(24, 24, 114);
+}
+.sidenav {
+  width: 200px;
+  height: 100%;
+  position: fixed;
+  background-color: rgb(4, 4, 51);
+  overflow: hidden;
+}
+.sidenav a {
+  padding: 18px 8px 8px 32px;
+  text-decoration: none;
+  text-transform: uppercase;
+  color: white;
+  display: block;
+  font-family: "Times New Roman", Times, serif;
+  font-weight: bold;
+}
+.sidenav a:hover {
+  background-color: rgb(24, 24, 114);
+}
+ul.horz {
+  display: flex;
+  list-style: none;
+  float: right;
+}
+ul.vert {
+  display: block;
+  list-style: none;
+}
+.header {
+  display: flex;
+  margin: 20px 300px;
+  width: 1000px;
+}
+.card1 {
+  border-color: rgb(251, 247, 247);
+  border-style: double;
+  border-radius: 5px;
+  padding: 15px;
+  text-align: justify;
+  width: 300px;
+  margin: 20px 30px;
+  background-color: rgb(4, 4, 40);
+  color: white;
+}
+.card2 {
+  border-color: rgb(251, 247, 247);
+  border-style: double;
+  border-radius: 5px;
+  padding: 15px;
+  text-align: justify;
+  width: 300px;
+  margin: 20px 30px;
+  background-color: rgb(4, 4, 40);
+  color: white;
+}
+.card3 {
+  border-color: rgb(244, 240, 240);
+  border-style: double;
+  border-radius: 5px;
+  padding: 15px;
+  text-align: justify;
+  width: 300px;
+  margin: 20px 30px;
+  background-color: rgb(4, 4, 40);
+  color: white;
+}
+h1,
+h2,
+h3 {
+  font-family: "Times New Roman", Times, serif;
+  color: white;
+  text-align: center;
+  font-size: 24px;
+}
+p {
+  text-indent: 20px;
+  padding: 20px 10px 10px 10px;
+}
+.github-link {
+  text-decoration: none;
+  color: rgb(21, 21, 21);
+  font-weight: bold;
+  font-family: "Times New Roman", Times, serif;
+  text-align: center;
+  display: block;
+  margin: 100px 300px;
+}
+.github-link a {
+  color: rgb(21, 21, 21);
+  text-decoration: none;
+  font-weight: bold;
+  font-family: "Times New Roman", Times, serif;
+}
+.github-link a:hover {
+  color: rgb(13, 131, 215);
+}
+.github-link a:visited {
+  color: rgb(13, 215, 127);
+}
+.github-link a:active {
+  color: rgb(215, 13, 13);
+}
+.github_link a:click {
+  color: rgb(181, 13, 215);
+}

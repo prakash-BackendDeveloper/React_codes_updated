@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      // Arithmetic operators
+      let x = 5;
+      let y = 10;
+      let z = x + y;
+      let a = y - x;
+      let b = x * y;
+      let c = y / x;
+      let d = y % x;
+      console.log("Addition:", z);
+      console.log("Subtraction:", a);
+      console.log("Multiplication:", b);
+      console.log("Division:", c);
+      console.log("Modulus:", d);
+
+      let price = 1200;
+      let quantity = 2;
+      let discount = 10;
+      let tax = 5;
+
+      let subtotal = price * quantity;
+      let discountAmount = (subtotal * discount) / 100;
+      let taxAmount = ((subtotal - discountAmount) * tax) / 100;
+      let total = subtotal - discountAmount + taxAmount;
+
+      console.log("Total Payable:", total);
+
+      // Assignment operators
+      //   =  += -=  *=  /=  %=
+      let quantity1 = 1;
+      quantity1 += 1;
+      quantity1 -= 1;
+      console.log("Quantity:", quantity1);
+
+      // Comparison operators
+      let a1 = 5;
+      let b1 = "5";
+      console.log("Equal to (==):", a1 == b1);
+      console.log("Strictly Equal to (===):", a1 === b1);
+      console.log("Not Equal to (!=):", a1 != b1);
+      console.log("Strictly Not Equal to (!==):", a1 !== b1);
+      console.log("Greater than (>):", a1 > b1);
+      console.log("Less than (<):", a1 < b1);
+      console.log("Greater than or equal to (>=):", a1 >= b1);
+      console.log("Less than or equal to (<=):", a1 <= b1);
+
+      let enteredPassword = "1234";
+      let savedPassword = "1234";
+
+      if (enteredPassword === savedPassword) {
+        console.log("Login Successful");
+      } else {
+        console.log("Invalid Password");
+      }
+
+      //Logical operators
+      let isLoggedIn = true;
+      let hasAccess = false;
+      console.log("AND (&&):", isLoggedIn && hasAccess);
+      console.log("OR (||):", isLoggedIn || hasAccess);
+      console.log("NOT (!):", !isLoggedIn);
+
+      let username = "admin";
+      let password = "1234";
+
+      if (username === "admin" && password === "1234") {
+        console.log("Login Successful");
+      } else {
+        console.log("Invalid Credentials");
+      }
+
+      let role = "manager";
+
+      if (role === "admin" || role === "manager") {
+        console.log("Access Granted");
+      } else {
+        console.log("Access Denied");
+      }
+
+      let email = "";
+
+      if (!email) {
+        console.log("Email is required");
+      }
+
+      // Increment and Decrement operators
+      let count = 0;
+      count++;
+      count--;
+      console.log("Count:", count);
+
+      let a2 = 5;
+      console.log(++a2);
+      console.log(a2++);
+      console.log(a2);
+
+      //Ternary operator
+      let age = 20;
+      let canVote = age >= 18 ? "Yes" : "No";
+      console.log("Can Vote:", canVote);
+    </script>
+  </body>
+</html>

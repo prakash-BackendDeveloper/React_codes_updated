@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Vignesh T - Personal Profile</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+      }
+      header,
+      nav,
+      main,
+      footer {
+        padding: 16px;
+      }
+      header {
+        background: #007bff;
+        color: #fff;
+      }
+      nav {
+        background: #f0f0f0;
+      }
+      nav a {
+        margin-right: 16px;
+        text-decoration: none;
+        color: #007bff;
+      }
+      .profile-img {
+        width: 150px;
+        border-radius: 50%;
+      }
+      section {
+        margin-bottom: 32px;
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+      }
+      th,
+      td {
+        border: 1px solid #ccc;
+        padding: 8px;
+      }
+      th {
+        background: #f8f8f8;
+      }
+      .skills {
+        list-style-type: square;
+      }
+      .social a {
+        margin-right: 8px;
+      }
+      .contact-form label {
+        display: block;
+        margin-top: 8px;
+      }
+      .contact-form input,
+      .contact-form textarea {
+        width: 100%;
+        padding: 6px;
+        margin-top: 4px;
+      }
+      .contact-form button {
+        margin-top: 12px;
+        background: #007bff;
+        color: #fff;
+        border: none;
+        padding: 8px 16px;
+      }
+      footer {
+        background: #222;
+        color: #fff;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <img
+        src="./Vignesh.png"
+        alt="Vignesh's Photo"
+        class="profile-img"
+        height="120"
+        width="20"
+      />
+      <h1>Vignesh T</h1>
+      <p>Web Developer & Designer</p>
+    </header>
+
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+      <a href="resume.pdf" target="_blank">Resume (Absolute Link)</a>
+    </nav>
+
+    <main>
+      <!-- About Section -->
+      <section id="about">
+        <h2>About Me</h2>
+
+        <p>
+          Hello! I'm Vignesh, a passionate web developer with experience in
+          building responsive and accessible websites. I love turning ideas into
+          reality using code.
+        </p>
+        <p><strong>Location:</strong> Chennai, India</p>
+        <div class="social">
+          <a href="https://twitter.com/" target="_blank">Twitter</a>
+          <a href="https://linkedin.com/" target="_blank">LinkedIn</a>
+          <a href="portfolio.html">Portfolio (Relative Link)</a>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section id="skills">
+        <h2>Skills</h2>
+        <ul class="skills">
+          <li>HTML5 &amp; CSS3</li>
+          <li>JavaScript</li>
+          <li>Bootstrap</li>
+          <li>Responsive Design</li>
+          <li>Git &amp; GitHub</li>
+        </ul>
+        <h3>Semantic Tags Used:</h3>
+        <ul>
+          <li>
+            &lt;header&gt;, &lt;nav&gt;, &lt;main&gt;, &lt;section&gt;,
+            &lt;footer&gt;
+          </li>
+        </ul>
+      </section>
+
+      <!-- Projects Section -->
+      <section id="projects">
+        <h2>Projects</h2>
+        <h3>Personal Blog</h3>
+        <p>
+          A blog website using HTML, CSS, and JavaScript.
+          <a href="blog.html">See Project</a>
+        </p>
+        <h3>Portfolio Website</h3>
+        <p>
+          My online portfolio showcasing my work.
+          <a href="portfolio.html">See Portfolio</a>
+        </p>
+        <h3>Table Example</h3>
+        <table>
+          <caption>
+            Recent Projects
+          </caption>
+          <thead>
+            <tr>
+              <th>Project</th>
+              <th>Type</th>
+              <th>Year</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Personal Blog</td>
+              <td>Blog</td>
+              <td>2024</td>
+            </tr>
+            <tr>
+              <td>Portfolio Website</td>
+              <td>Portfolio</td>
+              <td>2023</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Education Section -->
+      <section id="education">
+        <h2>Education</h2>
+        <ul>
+          <li>
+            <strong>B.Sc. Computer Science</strong><br />
+            University of Chennai, 2020-2023
+          </li>
+          <li>
+            <strong>Web Development Bootcamp</strong><br />
+            Online, 2023
+          </li>
+        </ul>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact">
+        <h2>Contact Me</h2>
+        <form class="contact-form">
+          <label for="name">Name</label>
+          <input type="text" id="name" required placeholder="Your Name" />
+
+          <label for="email">Email</label>
+          <input
+            type="email"
+            id="email"
+            required
+            placeholder="you@example.com"
+          />
+
+          <label for="message">Message</label>
+          <textarea
+            id="message"
+            rows="4"
+            required
+            placeholder="Type your message"
+          ></textarea>
+
+          <button type="submit">Send Message</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      &copy; 2025 Vignesh T |
+      <a href="#top" style="color: #fff">Back to top</a>
+    </footer>
+  </body>
+</html>

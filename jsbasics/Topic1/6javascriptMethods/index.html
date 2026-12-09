@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      //   Why Do We Use JavaScript Methods?
+      //   1. Save Time
+      //   No need to write complex logic again and again.
+      //   2. Clean & Readable Code
+      //   Code becomes short and easy to understand.
+      //   3. Reusable & Reliable
+      //   Methods are tested and optimized by JavaScript engines.
+      //   4. Reduce Errors
+      //   Built-in methods handle edge cases automatically.
+      //   5. Faster Development
+      //   Very useful in real projects & interviews.
+
+      // String Methods
+
+      const text = "JavaScript";
+      console.log(text.slice(0, 4));
+      console.log(text.slice(-6));
+
+      console.log(text.substring(0, 4));
+      console.log(text.substring(-6));
+
+      // splice
+      const arr = [1, 2, 3, 4, 5];
+      arr.splice(2, 1);
+      console.log(arr);
+      arr.splice(2, 1, 6, 7);
+      console.log(arr);
+
+      //   ARRAY METHODS
+      let a = [1, 2];
+      a.push(3);
+      console.log(a);
+      a.pop(); // remove last element
+      console.log(a);
+      a.unshift(10);
+      console.log(a);
+      a.shift(); // remove first element
+      console.log(a);
+      a.reverse();
+      console.log(a);
+      a.sort();
+      console.log(a);
+      let doubled = [1, 2, 3].map((n) => n * 2);
+      console.log(doubled);
+      let evenNumbers = [1, 2, 3, 4].filter((n) => n % 2 === 0);
+      console.log(evenNumbers);
+      let users = [
+        { id: 1, name: "Ram" },
+        { id: 2, name: "Sam" },
+      ];
+      console.log(users.find((u) => u.id === 2)); // returns the FIRST matching object, wont run after that
+
+      let search = "react";
+      let title = "React Basics Tutorial";
+
+      if (title.toLowerCase().includes(search.toLowerCase())) {
+        console.log("Result matched");
+      } else {
+        console.log("Result not matched");
+      }
+
+      let tags = ["js", "react"];
+      console.log(tags.join("-"));
+
+      let age = parseInt("25");
+      console.log(age);
+      console.log(Number("123abc"));
+      console.log(Number("123.45"));
+      console.log(Number("   123   "));
+      console.log(Number(""));
+      console.log(Number(true));
+      console.log(Number(false));
+      console.log(Number(null));
+      console.log(Number(undefined));
+      console.log(parseInt("123abc"));
+      console.log(parseInt("abc123.45"));
+      let price = parseFloat("199.99");
+      console.log(price);
+      let total = 199.567;
+      console.log(total.toFixed(2));
+
+      age = "18";
+      if (Number.isInteger(age)) {
+        console.log("Valid");
+      } else {
+        console.log("Invalid");
+      }
+
+      let qty = Number("5");
+      console.log(qty);
+
+      // Object.keys(obj)	array of keys
+      // Object.values(obj)	array of values
+      // Object.entries(obj)	array of [key, value] pairs
+      console.log(Object.keys({ a: 1, b: 2 }));
+      console.log(Object.values({ a: 1, b: 2 }));
+      console.log(Object.entries({ a: 1, b: 2 }));
+
+      // For - Used when you want full control over looping.
+      for (let i = 0; i < 5; i++) {
+        console.log(i);
+      }
+
+      // forEach() is an array method. It runs a function for every array item.
+      const arr1 = [10, 20, 30];
+
+      arr1.forEach(function (item) {
+        console.log(item);
+      });
+      arr1.forEach((value, index) => {
+        console.log(index, value);
+      });
+
+      // for of - Used to loop over iterable objects like arrays, strings, etc.
+      const nums = [10, 20, 30];
+
+      for (const value of nums) {
+        console.log(value);
+      }
+
+      // strings are also iterable
+      const text1 = "Hello";
+
+      for (const ch of text1) {
+        console.log(ch);
+      }
+
+      // set
+      const set = new Set([1, 2, 3, 3]);
+
+      for (const value of set) {
+        console.log(value);
+      }
+
+      // map
+      const map = new Map([
+        ["name", "harish"],
+        ["age", 22],
+      ]);
+
+      for (const item of map) {
+        console.log(item);
+      }
+
+      for (const [key, value] of map) {
+        console.log(key, value);
+      }
+      const user = {
+        name: "Harish",
+        age: 22,
+      };
+
+      // for (const key of user) {
+      //   console.log(key);
+      // }
+      for (const key in user) {
+        console.log(key, user[key]);
+      }
+
+      for (const [key, value] of Object.entries(user)) {
+        console.log(key, value);
+      }
+
+      const arr3 = ["a", "b", "c"];
+
+      for (const key in arr3) {
+        console.log(key);
+      }
+
+      const arr4 = ["a", "b", "c"];
+
+      for (const key of arr4) {
+        console.log(key);
+      }
+
+      // for	Full control looping
+      // while	Loop until condition becomes false
+      // do...while	Runs at least once
+      // for...of	Iterable values, Arrays/Strings/Sets/Maps
+      // for...in	Object keys
+      // forEach()	Simple array iteration
+
+      // has Own Property
+      const user3 = {
+        name: "Harish",
+        age: 22,
+      };
+
+      console.log(user3.hasOwnProperty("name"));
+      console.log(user3.hasOwnProperty("city"));
+
+      // Object.freeze() - Prevents modification of an object. cannot add, delete, or change properties.
+      const user4 = {
+        name: "Harish",
+        age: 22,
+      };
+      Object.freeze(user4);
+      user4.name = "Kumar";
+      console.log(user4);
+
+      // Object.seal() - Prevents adding or deleting properties, but allows modification of existing properties.
+      const user5 = {
+        name: "Harish",
+        age: 22,
+      };
+      Object.seal(user5);
+      user5.name = "Kumar";
+      user5.city = "Delhi";
+      console.log(user5);
+
+      // Object.assign() - Copies properties from one or more source objects to a target object.
+      const target = { a: 1 };
+      const source = { b: 2, c: 3 };
+      const source1 = { d: 4 };
+      const source2 = { e: 5 };
+      Object.assign(target, source, source1, source2);
+      console.log(target);
+
+      const basicInfo = {
+        name: "Nixson",
+        age: 25,
+      };
+
+      const contactInfo = {
+        email: "nixson@gmail.com",
+        phone: "9876543210",
+      };
+
+      const userProfile = Object.assign({}, basicInfo, contactInfo);
+
+      console.log(userProfile);
+
+      // Math Methods
+
+      console.log(Math.round(4.7));
+      console.log(Math.floor(4.7));
+      console.log(Math.ceil(4.2));
+      console.log(Math.max(10, 20, 5));
+      console.log(Math.min(10, 20, 5));
+      console.log(Math.random());
+      console.log(Math.sqrt(16));
+      console.log(Math.pow(2, 3));
+      console.log(Math.abs(-5));
+      console.log(Math.PI);
+
+      let otp = Math.floor(Math.random() * 9000) + 1000;
+      console.log("Your OTP is:", otp);
+
+      // Date methods
+      const indiaTime = new Date(
+        new Date().toLocaleString("en-US", { timeZone: "Asia/Kolkata" }),
+      );
+
+      console.log("Current Date and Time in India:", indiaTime);
+
+      let year = indiaTime.getFullYear();
+      console.log("Current Year:", year);
+
+      let month = indiaTime.getMonth() + 1;
+      console.log("Current Month:", month);
+
+      let today = indiaTime.getDate();
+      console.log("Today's Date:", today);
+
+      let h = indiaTime.getHours();
+
+      if (h < 12) {
+        console.log("Good Morning");
+      } else if (h < 17) {
+        console.log("Good Afternoon");
+      } else {
+        console.log("Good Evening");
+      }
+
+      let minutes = indiaTime.getMinutes();
+      console.log("Current Minutes:", minutes);
+    </script>
+  </body>
+</html>

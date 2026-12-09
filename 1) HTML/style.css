@@ -1,0 +1,6 @@
+.row {
+  background-image: url(./HTML/images/maxresdefault.jpg);
+  width: 200px;
+  height: 300px;
+  background-size: contain;
+}

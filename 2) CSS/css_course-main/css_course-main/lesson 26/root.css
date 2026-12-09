@@ -1,0 +1,30 @@
+/* Global variables */
+:root {
+  --font-family-main: "Kumbh Sans", sans-serif;
+  --font-size-base: 16px;
+  --font-size-small: 2rem;
+  --font-size-large: 3rem;
+  --font-color-primary: rgb(235, 45, 12);
+}
+
+/* Apply variables */
+body {
+  font-family: var(--font-family-main);
+  font-size: var(--font-size-base);
+  padding: 20px;
+}
+
+h1 {
+  color: var(--font-color-primary);
+}
+
+.small-text {
+  font-size: var(--font-size-small);
+  color: gray;
+}
+
+.large-text {
+  font-size: var(--font-size-large);
+  display: none;
+  display: block;
+}

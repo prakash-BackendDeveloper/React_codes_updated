@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>HTML Input Types Example</title>
+  </head>
+  <body>
+    <h2>HTML Input Types Demo</h2>
+
+    <form>
+      <label>Button:</label>
+      <input type="button" value="Click Me" /><br /><br />
+
+      <label>Checkbox:</label>
+      <input type="checkbox" /> I agree<br /><br />
+
+      <label>Color:</label>
+      <input type="color" /><br /><br />
+
+      <label>Date:</label>
+      <input type="date" /><br /><br />
+
+      <label>Date & Time:</label>
+      <input type="datetime-local" /><br /><br />
+
+      <label>Email:</label>
+      <input type="email" placeholder="example@email.com" /><br /><br />
+
+      <label>File Upload:</label>
+      <input type="file" /><br /><br />
+
+      <label>Month:</label>
+      <input type="month" /><br /><br />
+
+      <label>Number:</label>
+      <input type="number" min="1" max="100" /><br /><br />
+
+      <label>Password:</label>
+      <input type="password" /><br /><br />
+
+      <label>Radio:</label>
+      <input type="radio" name="gender" /> Male
+      <input type="radio" name="gender" /> Female<br /><br />
+
+      <label>Range:</label>
+      <input type="range" min="0" max="100" /><br /><br />
+
+      <label>Reset:</label>
+      <input type="reset" /><br /><br />
+
+      <label>Search:</label>
+      <input type="search" /><br /><br />
+
+      <label>Submit:</label>
+      <input type="submit" value="Submit Form" /><br /><br />
+
+      <label>Telephone:</label>
+      <input type="tel" placeholder="123-456-7890" /><br /><br />
+
+      <label>Text:</label>
+      <input type="text" placeholder="Your name" /><br /><br />
+
+      <label>Time:</label>
+      <input type="time" /><br /><br />
+
+      <label>URL:</label>
+      <input type="url" placeholder="https://example.com" /><br /><br />
+
+      <label>Week:</label>
+      <input type="week" /><br /><br />
+
+      <label for="countryCode">Country Code:</label>
+      <input
+        type="text"
+        id="countryCode"
+        name="countryCode"
+        value="+91"
+        size="3"
+        required
+      />
+
+      <!-- Phone Number -->
+      <label for="phone">Phone Number:</label>
+      <input
+        type="tel"
+        id="phone"
+        name="phone"
+        pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"
+        placeholder="123-456-7890"
+        required
+      />
+
+      <br /><br />
+      <button type="submit">Submit</button>
+    </form>
+  </body>
+</html>

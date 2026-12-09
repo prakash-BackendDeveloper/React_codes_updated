@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!--Throttle Meaning Execute the function only once within a fixed time interval. -->
+    <!-- Best when continuous updates needed. -->
+    <div style="height: 200vh">
+      <p>Scroll down to see throttling in action.</p>
+    </div>
+    <script>
+      function throttle(fn, delay) {
+        let flag = true;
+
+        return function () {
+          if (flag) {
+            fn();
+
+            flag = false;
+
+            setTimeout(() => {
+              flag = true;
+            }, delay);
+          }
+        };
+      }
+      function handleScroll() {
+        console.log("Scrolling...");
+      }
+
+      const throttledScroll = throttle(handleScroll, 3000);
+
+      window.addEventListener("scroll", throttledScroll);
+
+      function handleResize() {
+        console.log("Resizing...");
+      }
+
+      function throttle(fn, delay) {
+        let flag = true;
+
+        return function () {
+          if (flag) {
+            fn();
+
+            flag = false;
+
+            setTimeout(() => {
+              flag = true;
+            }, delay);
+          }
+        };
+      }
+
+      const throttledResize = throttle(handleResize, 1000);
+
+      window.addEventListener("resize", throttledResize);
+    </script>
+  </body>
+</html>

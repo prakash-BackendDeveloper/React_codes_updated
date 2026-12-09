@@ -1,0 +1,37 @@
+* {
+  font-size: 40px;
+}
+
+p {
+  /* text-decoration: underline; */
+  /* text-decoration: overline; */
+  /* text-decoration: line-through; */
+  /* text-decoration: none; */
+  /* text-decoration: wavy underline; */
+  /* text-decoration: wavy overline; */
+  /* text-decoration: wavy line-through; */
+  /* text-decoration: double underline; */
+  /* text-decoration: double overline; */
+  /* text-decoration: double line-through; */
+  /* text-decoration: dashed underline; */
+  /* text-decoration: dotted overline; */
+  /* text-decoration: wavy line-through;
+  text-decoration-color: red;
+  text-decoration-thickness: 2px;
+  font-family: "Times New Roman", Times, serif; */
+}
+/* input,
+button {
+  font: inherit;
+} */
+/* letter-spacing: 2em; */
+p {
+  text-transform: capitalize;
+  text-transform: uppercase;
+  text-align: start;
+  text-indent: 5em;
+  /* letter-spacing: 1em; */
+  word-spacing: 2em;
+  font-weight: 100;
+  font-style: italic;
+}

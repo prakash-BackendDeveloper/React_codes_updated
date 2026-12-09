@@ -1,0 +1,49 @@
+/* .container {
+  display: flex;
+}
+
+.box {
+  background: black;
+  color: white;
+  padding: 20px;
+}
+
+.one {
+  flex-grow: 1;
+  background-color: royalblue;
+}
+.two {
+  flex-grow: 2;
+} 
+.three {
+  flex-grow: 1;
+  background-color: royalblue;
+}
+
+----- */
+/* 
+.container {
+  display: flex;
+  width: 100vw;
+}
+
+.box {
+  width: 150px;
+  background: black;
+  color: white;
+}
+
+.one {
+  flex-basis: 100px;
+  flex-shrink: 1;
+  background-color: royalblue;
+}
+.two {
+  flex-basis: 200px;
+  flex-shrink: 2;
+}
+.three {
+  flex-basis: 100px;
+  flex-shrink: 0;
+  background-color: royalblue;
+} */

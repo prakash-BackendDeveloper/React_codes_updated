@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>animation-fill-mode Examples</title>
+    <style>
+      .container {
+        display: flex;
+        gap: 24px;
+        margin-top: 40px;
+        justify-content: center;
+      }
+      .box {
+        width: 80px;
+        height: 80px;
+        background: #3498db;
+        opacity: 0;
+        margin-bottom: 8px;
+        border-radius: 8px;
+        font-family: Arial, sans-serif;
+        color: #fff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+      }
+      .label {
+        text-align: center;
+        font-size: 14px;
+        color: #222;
+      }
+      /* Keyframes: fade in (opacity 0 to 1) */
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+        }
+        to {
+          opacity: 1;
+        }
+      }
+      /* None (default) */
+      .none {
+        animation: fadeIn 5s 1s 1 normal none;
+      }
+      /* Forwards: stays at last keyframe after animation */
+      .forwards {
+        animation: fadeIn 2s 1s 1 normal forwards;
+      }
+      /* Backwards: uses first keyframe during delay */
+      .backwards {
+        animation: fadeIn 2s 1s 1 normal backwards;
+      }
+      /* Both: uses first keyframe during delay, last keyframe after animation */
+      .both {
+        animation: fadeIn 2s 1s 1 normal both;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div>
+        <div class="box none">none</div>
+        <div class="label">none (default)</div>
+      </div>
+      <div>
+        <div class="box forwards">forwards</div>
+        <div class="label">forwards</div>
+      </div>
+      <div>
+        <div class="box backwards">backwards</div>
+        <div class="label">backwards</div>
+      </div>
+      <div>
+        <div class="box both">both</div>
+        <div class="label">both</div>
+      </div>
+    </div>
+    <p style="text-align: center; margin-top: 40px; color: #444">
+      All boxes have a 1s delay before animation starts.<br />
+      Watch how each behaves before and after the animation!
+    </p>
+  </body>
+</html>

@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Display</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main>
+      <!-- <p>This is a paragraph.</p>
+      <p>This is <span class="opposite">another</span> paragraph.</p>
+      <br /> -->
+
+      <h3>Default behavior (inline)</h3>
+
+      <span style="background: lightblue">Span 1</span>
+      <span style="background: lightgreen">Span 2</span>
+      <span style="background: #f08080">Span 3</span>
+
+      <br />
+      <hr />
+
+      <h2>Default (Inline) — margin & height will NOT work properly</h2>
+
+      <span style="background: lightblue; margin: 50px; height: 50px"
+        >Span 1</span
+      >
+      <span style="background: lightgreen; margin: 50px; height: 50px"
+        >Span 2</span
+      >
+      <span style="background: lightcoral; margin: 20px; height: 50px"
+        >Span 3</span
+      >
+
+      <span style="background: lightblue; margin: 20px; height: 100px">
+        Span 1
+      </span>
+
+      <span
+        style="
+          display: inline-block;
+          background: lightblue;
+          margin: 50px;
+          height: 100px;
+        "
+      >
+        Span 1
+      </span>
+
+      <br /><br />
+
+      <h3>Default img (inline)</h3>
+      <img src="https://picsum.photos/50/50" style="margin: 50px" />
+      <img src="https://picsum.photos/50/50" style="margin: 50px" />
+
+      <h3>img with display: block</h3>
+      <img
+        src="https://picsum.photos/50/50"
+        style="display: block; margin: 50px"
+      />
+      <img
+        src="https://picsum.photos/50/50"
+        style="display: block; margin: 50px"
+      />
+
+      <h3>With display: block</h3>
+
+      <span style="display: block; background: lightblue">Span 1</span>
+      <span style="display: block; background: lightgreen">Span 2</span>
+      <span style="display: block; background: lightcoral">Span 3</span>
+      <br />
+
+      <hr />
+
+      <!-- a tags -->
+
+      <h2>1️⃣ Default behavior (inline)</h2>
+      <a href="#" style="background: lightblue; display: block">Link 1</a>
+      <a href="#" style="background: lightgreen">Link 2</a>
+      <a href="#" style="background: lightcoral">Link 3</a>
+
+      <br /><br />
+      <div style="height: 100vh"></div>
+
+      <nav>
+        <ul>
+          <li><a href="#">Intro</a></li>
+          <li><a href="#">Portfolio</a></li>
+          <li><a href="#">Projects</a></li>
+        </ul>
+      </nav>
+    </main>
+    <div class="divClass">
+      I created page one with information about I created page one with
+      information about I created page one with information about I created page
+      one with information about I created page one with information about I
+      created page one with information about I created page one with
+      information about
+    </div>
+
+    <!-- Similar to pre tag  -->
+    <div style="white-space: pre; width: 200px">
+      This is spaced and goes to new line
+    </div>
+
+    <!-- It keeps all spaces and line breaks, but allows the text to wrap to the next line when no width -->
+    <!-- Check the learning Doc -->
+    <div style="white-space: pre-wrap; width: 200px; border: 1px solid black">
+      Hello World! This is on a new line and might wrap if the line is too long.
+    </div>
+  </body>
+</html>

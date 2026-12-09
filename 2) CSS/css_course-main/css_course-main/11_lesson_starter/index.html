@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>z-index</title>
+    <style>
+      .responsive-box {
+        width: 50vw;
+        height: 30vh;
+        background-color: hsl(200, 100%, 90%);
+        margin: 20px auto;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="responsive-box">Responsive Box</div>
+
+    <div style="position: absolute; z-index: 30; background-color: #ffcc99">
+      Box 3
+    </div>
+
+    <div style="position: absolute; z-index: 25; background-color: #b399ff">
+      Box 2
+    </div>
+  </body>
+</html>

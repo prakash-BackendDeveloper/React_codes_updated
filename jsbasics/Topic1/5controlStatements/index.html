@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      // If statement
+      let age = 20;
+
+      if (age > 18) {
+        console.log("Adult");
+      }
+
+      // If-else statement
+      let isLoggedIn = false;
+
+      if (isLoggedIn) {
+        console.log("Welcome back!");
+      } else {
+        console.log("Please log in");
+      }
+
+      // else-if statement
+      let score = 65;
+      let grade;
+
+      if (score >= 90) {
+        grade = "A";
+      } else if (score >= 75) {
+        grade = "B";
+      } else if (score >= 60) {
+        grade = "C";
+      } else {
+        grade = "D";
+      }
+
+      console.log(grade);
+
+      // nested if statement
+      let username = "admin";
+      let password = "1234";
+      if (username === "admin") {
+        if (password === "1234") {
+          console.log("Login successful");
+        } else {
+          console.log("Incorrect password");
+        }
+      } else {
+        console.log("User not found");
+      }
+
+      // switch statement
+      let day = 10;
+      let dayName;
+      switch (day) {
+        case 1:
+          dayName = "Monday";
+          break;
+        case 2:
+          dayName = "Tuesday";
+          break;
+        case 3:
+          dayName = "Wednesday";
+          break;
+        case 4:
+          dayName = "Thursday";
+          break;
+        default:
+          dayName = "Invalid day";
+      }
+      console.log(dayName);
+    </script>
+  </body>
+</html>

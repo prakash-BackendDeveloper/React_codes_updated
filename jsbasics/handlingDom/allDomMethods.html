@@ -1,0 +1,433 @@
+<!doctype html>
+<html>
+  <head>
+    <title>getElementsByClassName Example</title>
+  </head>
+  <body>
+    <h3 class="classExample">GetElementByClassName Example</h3>
+    <p class="myClass">Item 1</p>
+    <p class="myClass">Item 2</p>
+    <button onclick="changeText()">Change All</button>
+    <br />
+    <br />
+    <hr />
+
+    <h3 class="idExample">GetElementById Example</h3>
+    <br />
+    <div id="container">User Name</div>
+    <br />
+    <button onclick="addListItem()">Add Item</button>
+    <br />
+    <br />
+    <hr />
+
+    <h3 class="tagExample">getElementsByTagName Example</h3>
+
+    <h5>JavaScript</h5>
+    <h5>HTML</h5>
+    <h5>CSS</h5>
+
+    <button onclick="changeTags()">Change All h5</button>
+    <br />
+    <br />
+    <hr />
+
+    <h3 class="createExample">createElement Example</h3>
+
+    <ul id="fruitList">
+      <li>Apple</li>
+      <li>Mango</li>
+    </ul>
+
+    <button onclick="createNewElement()">Add Fruit</button>
+
+    <br />
+    <br />
+    <hr />
+    <h3 class="appendTypesExample">append Different Examples</h3>
+
+    <ul id="demoList">
+      <li>Apple</li>
+    </ul>
+
+    <button onclick="appendExamples()">Run append()</button>
+    <br />
+    <br />
+    <hr />
+    <h3 class="prependExample">prepend Example</h3>
+
+    <ul id="cityList">
+      <li>Chennai</li>
+      <li>Bangalore</li>
+    </ul>
+
+    <button onclick="prependExample()">Add City at Start</button>
+    <br />
+    <br />
+    <hr />
+    <h3 class="insertBeforeExample">insertBefore Example</h3>
+
+    <ul id="fruitList1">
+      <li>Apple</li>
+      <li>Mango</li>
+      <li>Grapes</li>
+    </ul>
+
+    <button onclick="insertBeforeExample()">Insert Orange Before Mango</button>
+    <br />
+    <br />
+    <hr />
+    <h3 class="removeExample">remove Example</h3>
+
+    <ul id="removeList">
+      <li>Apple</li>
+      <li>Mango</li>
+      <li>Orange</li>
+    </ul>
+
+    <button onclick="removeExample()">Remove Orange</button>
+    <br />
+    <br />
+    <hr />
+    <h3 class="removeChildExample">removeChild Example</h3>
+
+    <ul id="studentList">
+      <li>Prakash</li>
+      <li>Rahul</li>
+      <li>Kumar</li>
+    </ul>
+
+    <button onclick="removeChildExample()">Remove Rahul</button>
+    <br />
+    <br />
+    <hr />
+    <h3 class="replaceChildExample">replaceChild Example</h3>
+
+    <ul id="fruitList9">
+      <li>Apple</li>
+      <li>Mango</li>
+      <li>Orange</li>
+    </ul>
+
+    <button onclick="replaceChildExample()">Replace Mango with Grapes</button>
+    <br />
+    <br />
+    <hr />
+    <h3 class="innerTextExample">innerText Example</h3>
+
+    <p id="message">Hello JavaScript</p>
+
+    <button onclick="changeInnerText()">Change Text</button>
+    <br />
+    <br />
+    <hr />
+    <h3 class="textContentExample">textContent Example</h3>
+
+    <p id="contentText">
+      Hello
+      <span style="display: none"> Hidden Text </span>
+    </p>
+
+    <button onclick="changeTextContent()">Change Content</button>
+    <br />
+    <br />
+    <hr />
+    <h3 class="innerHTMLExample">innerHTML Example</h3>
+
+    <div id="box">
+      <p>Hello</p>
+    </div>
+
+    <button onclick="changeInnerHTML()">Change HTML</button>
+    <br />
+    <br />
+    <hr />
+    <h3 class="addEventListenerExample">addEventListener Example</h3>
+
+    <button id="clickButton">Click Me</button>
+
+    <p id="result">Waiting for click...</p>
+    <br />
+    <br />
+    <hr />
+    <h3 class="removeEventListenerExample">removeEventListener Example</h3>
+
+    <button id="clickBtn">Click Me</button>
+
+    <button id="removeBtn">Remove Event</button>
+
+    <p id="message1">Waiting...</p>
+    <br />
+    <br />
+    <hr />
+
+    <h3 class="classListAddExample">
+      classList.add and classList.remove Example
+    </h3>
+
+    <p id="text">Learn JavaScript</p>
+
+    <button onclick="addClassExample()">Add Class</button>
+    <button onclick="removeClassExample()">Remove Class</button>
+    <br />
+    <br />
+    <hr />
+    <h3 class="setAttributeExample">setAttribute Example</h3>
+
+    <img
+      id="myImage"
+      src="https://www.shutterstock.com/image-photo/sun-sets-behind-mountain-ranges-600nw-2479236003.jpg"
+      alt="Placeholder Image"
+      width="300"
+      height="300"
+    />
+
+    <br /><br />
+
+    <button onclick="setAttributeExample()">Change Image Width</button>
+    <br />
+    <br />
+    <hr />
+    <h3 class="getAttributeExample">getAttribute Example</h3>
+
+    <a id="myLink" href="https://google.com"> Visit Google </a>
+
+    <br /><br />
+
+    <button onclick="getAttributeExample()">Get Link</button>
+    <br />
+    <br />
+    <hr />
+
+    <style>
+      .highlight {
+        color: white;
+        background-color: green;
+        padding: 10px;
+      }
+    </style>
+
+    <script>
+      function changeText() {
+        let items = document.getElementsByClassName("myClass");
+
+        console.log(items[0].innerText);
+        console.log(items[1].textContent);
+
+        for (let i = 0; i < items.length; i++) {
+          items[i].textContent = "Updated by Class!";
+        }
+      }
+      function addListItem() {
+        const item = document.getElementById("container").textContent;
+        console.log(item);
+      }
+      function changeTags() {
+        let tags = document.getElementsByTagName("h5");
+        console.log(tags[0].innerText);
+        for (let i = 0; i < tags.length; i++) {
+          tags[i].textContent = "Updated Tag!";
+        }
+      }
+      // appendChild() can add only one node(element) at a time. (older method)
+      function createNewElement() {
+        const li = document.createElement("li");
+
+        li.textContent = "Orange";
+
+        document.getElementById("fruitList").appendChild(li);
+      }
+      // append() can add multiple nodes(elements) and text at a time. (modern method)
+      function appendExamples() {
+        const list = document.getElementById("demoList");
+
+        // 1. Append element
+        const li = document.createElement("li");
+        li.textContent = "Mango";
+
+        list.append(li);
+
+        // 2. Append text
+        list.append(" -- Text Added -- ");
+
+        // 3. Append multiple values
+        const li2 = document.createElement("li");
+        li2.textContent = "Orange";
+
+        const li3 = document.createElement("li");
+        li3.textContent = "Grapes";
+
+        list.append(li2, li3);
+      }
+      function prependExample() {
+        const list = document.getElementById("cityList");
+
+        // Create new li
+        const li = document.createElement("li");
+
+        // Add text
+        li.textContent = "Mumbai";
+
+        // Add at beginning
+        list.prepend(li);
+
+        console.log(li);
+      }
+      function insertBeforeExample() {
+        const list = document.getElementById("fruitList1");
+
+        // Create new li
+        const li = document.createElement("li");
+
+        // Add text
+        li.textContent = "Orange";
+
+        // Select existing element
+        const mang = document.querySelectorAll("#fruitList1 li")[1];
+
+        // Insert before Mango
+        list.insertBefore(li, mang);
+
+        console.log(li);
+      }
+      function removeExample() {
+        // Select Orange item
+        const orange = document.querySelectorAll("#removeList li")[2];
+
+        // Remove element
+        orange.remove();
+      }
+      function removeChildExample() {
+        // Select parent
+        const list = document.getElementById("studentList");
+
+        // Select child
+        const rahul = document.querySelectorAll("#studentList li")[1];
+
+        // Parent removes child
+        list.removeChild(rahul);
+
+        console.log("Rahul removed");
+      }
+      function replaceChildExample() {
+        // Select parent
+        const list = document.getElementById("fruitList9");
+
+        // Create new element
+        const newLi = document.createElement("li");
+
+        newLi.textContent = "Grapes";
+
+        // Select old element
+        const mango = document.querySelectorAll("#fruitList9 li")[1];
+
+        // Replace Mango with Grapes
+        list.replaceChild(newLi, mango);
+
+        console.log("Replaced Mango");
+      }
+      function changeInnerText() {
+        const text = document.getElementById("message");
+
+        console.log(text.innerText);
+
+        // Change visible text
+        text.innerText = "Text Changed!";
+
+        console.log(text.innerText);
+      }
+      // innerText → visible text
+      // textContent → all text (including hidden, space, new lines)
+      function changeTextContent() {
+        const text = document.getElementById("contentText");
+
+        console.log(text.textContent);
+
+        // Change all text content
+        text.textContent = "Content Updated!";
+
+        console.log(text.textContent);
+      }
+      function changeInnerHTML() {
+        const box = document.getElementById("box");
+
+        console.log(box.innerHTML);
+
+        // Change HTML content
+        box.innerHTML += "<h2>Welcome</h2><p>JavaScript DOM</p>";
+
+        console.log(box.innerHTML);
+      }
+      // addEventListener Example
+      const button = document.getElementById("clickButton");
+
+      button.addEventListener("click", showMessage);
+
+      function showMessage() {
+        const result = document.getElementById("result");
+
+        result.innerText = "Button Clicked!";
+
+        console.log("Button clicked");
+      }
+
+      // removeEventListener Example
+      const clickBtn = document.getElementById("clickBtn");
+
+      const removeBtn = document.getElementById("removeBtn");
+
+      function showMessage1() {
+        document.getElementById("message1").innerText = "Button Clicked!";
+
+        console.log("Click event working");
+      }
+      function showMessage3() {
+        document.getElementById("message1").innerText = "Button Clickedddd!";
+
+        console.log("Click event working");
+      }
+
+      // Add event listener
+      clickBtn.addEventListener("click", showMessage1);
+      clickBtn.addEventListener("click", showMessage3);
+
+      // Remove event listener - function reference must be the same
+      removeBtn.addEventListener("click", function () {
+        clickBtn.removeEventListener("click", showMessage1);
+        clickBtn.removeEventListener("click", showMessage3);
+        console.log("Event Removed");
+      });
+
+      // classList.add() Example
+      function addClassExample() {
+        const text = document.getElementById("text");
+
+        // Add class
+        text.classList.add("highlight");
+      }
+      function removeClassExample() {
+        const text = document.getElementById("text");
+
+        // Remove class
+        text.classList.remove("highlight");
+      }
+
+      function setAttributeExample() {
+        const image = document.getElementById("myImage");
+
+        // Set attribute
+        image.setAttribute("width", "150");
+        image.setAttribute("height", "150");
+      }
+
+      function getAttributeExample() {
+        const link = document.getElementById("myLink");
+
+        // Get attribute
+        const url = link.getAttribute("href");
+
+        console.log(url);
+      }
+    </script>
+  </body>
+</html>

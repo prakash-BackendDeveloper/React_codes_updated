@@ -1,0 +1,19 @@
+/* Universal Selector */
+* {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* Select both element */
+h1,
+h2 {
+  text-decoration: underline;
+  color: brown;
+}
+/* P inside h1 */
+h1 p {
+  text-decoration: line-through;
+  color: rgb(210, 166, 72);
+}
+p {
+  color: rgb(18, 206, 27);
+}

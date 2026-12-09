@@ -1,0 +1,72 @@
+/* User Agent - so set universally 0  */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* root == html , :root === html  */
+html {
+  font-size: 18px;
+}
+/* Height will increase automatically bz min-height */
+body {
+  min-height: 100vh;
+}
+body::-webkit-scrollbar {
+  display: none;
+}
+a header {
+  width: 50%;
+}
+/* Percentage mostly width and height */
+h1 {
+  border: 2px dashed red;
+  width: 50%;
+  font-size: 2rem;
+  padding: 1em;
+  /* 3rem = 54px, 1em = 54px */
+}
+
+main {
+  font-size: 2rem;
+}
+
+p {
+  font-size: 2rem;
+  /* Change according to the browser size/root not parent(here main is the parent). Avoid px use px only for borders */
+  /* font-size: 2em; */
+  /* Html * 2 = main = 32px, main * 2 than p = 64px. 
+  */
+  /* dont use em mostly, if we remove main, the size of p will affect. use em for padding */
+
+  width: 70ch;
+  /* normally text takes 100% width, now only 40chracters*/
+}
+
+/* Border box, content box example  */
+h2 {
+  border: 2px solid red;
+  width: 400px;
+  font-size: 2rem;
+  padding: 1em;
+}
+h3 {
+  border: 5px dashed green;
+  border-top-width: 10px;
+  border-right-color: darkmagenta;
+  outline: 5px solid blue;
+  outline-offset: -15px;
+  font-size: 2rem;
+  margin: 2rem 2rem 3rem 2rem;
+  padding: 1.5rem 2rem 2rem 2rem;
+}
+.ravikanth {
+  border: 10px solid rgb(2, 172, 27);
+  margin: auto;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  padding: 50px;
+  background-color: pink;
+}
